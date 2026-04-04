@@ -1,0 +1,38 @@
+{
+  "units": "mm",
+  "vtx_format": "xyz rows",
+  "main_length_target_mm": 50.0,
+  "n_main_sections": 250,
+  "n_main_theta": 72,
+  "n_main_lumen_points": 18000,
+  "n_main_eem_points": 18000,
+  "n_main_outer_points": 18000,
+  "outer_adventitia_offset_from_eem_mm": 0.4,
+  "branches": [
+    {
+      "name": "branch_1_lumen.vtx",
+      "takeoff_fraction": 0.16,
+      "n_points": 4560
+    },
+    {
+      "name": "branch_2_lumen.vtx",
+      "takeoff_fraction": 0.31,
+      "n_points": 4560
+    },
+    {
+      "name": "branch_3_lumen.vtx",
+      "takeoff_fraction": 0.47,
+      "n_points": 4560
+    },
+    {
+      "name": "branch_4_lumen.vtx",
+      "takeoff_fraction": 0.66,
+      "n_points": 4560
+    },
+    {
+      "name": "branch_5_lumen.vtx",
+      "takeoff_fraction": 0.82,
+      "n_points": 4560
+    }
+  ]
+}
